@@ -1,0 +1,69 @@
+<!<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="景区概况.html">景区概况</a></li>
+            <li><a href="热门景点.html">热门景点</a></li>
+            <li><a href="美食推荐.html">美食推荐</a></li>
+            <li><a href="住宿指南.html">住宿指南</a></li>
+            <li><a href="旅游路线.html">旅游线路</a></li>
+            <li><a href="留言互动.html">留言互动</a></li>
+        </ul>
+    </nav>
+
+    <div class="tu1" align="center">
+        <img src="./img/1.jpg" alt="">
+    </div>
+
+    <div>
+        <h1 align="center"><apan class="remen">热门景点</apan></h1>
+    </div>
+
+
+    <div class="beijin">
+        <div class="yth">
+            <video src="./视频/yth.mp4" controls autoplay muted loop>仰天湖宣传片</video>
+            <p align="center">仰天湖大草原</p>
+            <p class="rmjd">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;草长莺飞仰天碧， 马驰风逸大草原。<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;----漫步仰天湖，心灵随草浪起伏，大草原的辽阔，让旅途的每一刻都成为永恒的风景。
+            </p>
+        </div>
+
+        <div class="yth">
+            <video src="./视频/gyl.mp4" controls autoplay muted loop>高椅岭宣传片</video>
+            <p align="center">高椅岭</p>
+            <p class="rmjd">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;丹霞如画映高椅，碧水绕峰醉岭间。<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;----漫步高椅岭，丹霞地貌如诗如画,碧水绕峰流转，让人沉醉于这自然雕琢的绝美风光之中。
+            </p>
+        </div>
+
+        <div class="yth yth2">
+            <video src="./视频/sxl.mp4" controls autoplay muted loop>苏仙岭宣传片</video>
+            <p align="center">苏仙岭</p>
+            <p class="rmjd">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“天下第十八福地”--苏仙岭<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;----“郴江幸自绕郴山为谁流下潇湘去”。
+            </p>
+        </div>
+
+        <div class="yth yth2">
+            <video src="./视频/djh.mp4" controls autoplay muted loop>东江湖宣传片</video>
+            <p align="center">东江湖</p>
+            <p class="rmjd">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;雾锁江面隐仙境，舟行水上泛银光<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;----雾漫小东江，轻纱般的雾气缭绕江面,仿佛步入仙境；一叶扁舟悠然前行，水面泛起层层银光，美不胜收。
+            </p>
+        </div>
+    </div>
+     <footer>
+        <hr>
+            <p align="center">版权所有:郴州市旅游局办公室 &nbsp;|&nbsp; 联系电话: 12346-888 &nbsp;|&nbsp; 地址:湖南省郴州市燕泉街道38号</p>
+    </footer>
+</body>
+</html>

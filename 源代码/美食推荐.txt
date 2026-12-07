@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>郴州市旅游网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="景区概况.html">景区概况</a></li>
+            <li><a href="热门景点.html">热门景点</a></li>
+            <li><a href="美食推荐.html">美食推荐</a></li>
+            <li><a href="住宿指南.html">住宿指南</a></li>
+            <li><a href="旅游路线.html">旅游线路</a></li>
+            <li><a href="留言互动.html">留言互动</a></li>
+        </ul>
+    </nav>
+
+    <div class="tu1" align="center">
+        <img src="./img/1.jpg" alt="">
+    </div>
+
+    <div>
+        <h1 align="center"><apan class="remen">美食推荐</apan></h1>
+    </div>
+
+    <div class="beijin">
+        <div class="mstj">
+            <img src="./img/ms1.png" >
+            <img src="./img/ms2.png" >
+            <img src="./img/ms3.png" >
+            <img src="./img/ms4.png" >
+            <img src="./img/ms5.png" >
+            <img src="./img/ms6.png" >
+            <img src="./img/ms7.png" >
+            <img src="./img/ms8.png" >
+        </div>
+    </div>
+     <footer>
+        <hr>
+            <p align="center">版权所有:郴州市旅游局办公室 &nbsp;|&nbsp; 联系电话: 12346-888 &nbsp;|&nbsp; 地址:湖南省郴州市燕泉街道38号</p>
+    </footer>
+</body>
+</html>

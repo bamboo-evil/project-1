@@ -1,0 +1,150 @@
+
+        .navbar {
+            display: flex; /* 使用Flexbox布局 */
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #56bd30; /* 导航条背景颜色 */
+        }
+
+        .navbar li {
+            flex: 1; /* 使每个导航项平均分配空间 */
+        }
+
+        .navbar li a {
+            display: flex; /* 使链接也变成flex容器 */
+            justify-content: center; /* 水平居中内容 */
+            align-items: center; /* 垂直居中内容 */
+            color: white;
+            text-decoration: none;
+            padding: 14px 16px; /* 内边距 */
+        }
+
+        .navbar li a:hover {
+            background-color: #555; /* 鼠标悬停时的背景颜色 */
+        }
+
+        .tu1 img{
+            height: 550px;
+            width: 100%;
+        }
+
+        .remen{
+            color: rgb(194, 36, 36);text-shadow: -1px -1px white,1px 1px black;
+        }   
+
+        .beijin{
+            height: 1500px;
+            width: 1200px;
+            background-color: burlywood;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .beijin{
+            border-radius: 20px;
+        }
+
+        .yth video{
+            height: 300px;
+            width: 450px;
+            margin: 180px 0px 0px 100px;
+            padding: 0px;
+            border-radius: 20px;
+        }
+        .yth2 video{
+            margin-top: -100px;
+        }
+        .yth p{
+            margin-left: 100px;
+        }
+        .rmjd{
+            width: 420px;
+            font-family: "楷体";
+        }
+
+        
+        .xcp video{
+            margin-left: 120px;
+            margin-top: -400px;
+        }
+
+        .g1{
+            float: right;
+            margin-right: 100px;
+        }
+        .g2{
+            float: left;
+            width: 240px;
+            margin-left: 100px;
+            margin-top: 20px;
+        }
+        .czgk{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .czgk img{
+            width: 100px;
+            margin: 20px 0px 0px 50px;
+            padding: 0px;
+            border-radius: 12px;
+        }
+        .czgk p{
+            margin-top: 55px;
+            margin-left: 50px;
+            width: 1000px;
+        }
+        .czgk-foot{
+            margin-top: 72px;
+            margin-left: 100px;
+        }
+        .mstj{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .mstj img{
+            width: 300px;
+        }
+          .zszn video{
+            height: 800px;
+            border-radius: 20px;
+            margin-left: 360px;
+       }
+       .zszn h4{
+        font-family: "楷体";
+       }
+       .zszn h2{
+            font-family: serif;
+       }
+        .lylx .img1{
+            width: 520px;
+            height: auto;
+            float: left;
+            margin-left: 100px;
+            margin-top: 80px;
+        }
+        .lylx .img2{
+            width: 300px;
+            height: auto;
+            float: left;
+            margin-left: 100px;
+
+        }
+         .lylx .p11{
+            color: red;
+            font-size: 24px;
+        }
+        .lylx span{
+            color: blue;
+        }
+        
+        .lyhd form{
+            width: 450px;
+            margin: 50px 0 0 400px;
+        }
+        .lyhd fieldset{
+            border: 2px solid blue;
+            border-radius: 20px;
+        }
+        .lj{height: 100px;}

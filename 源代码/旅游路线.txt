@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    </head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="景区概况.html">景区概况</a></li>
+            <li><a href="热门景点.html">热门景点</a></li>
+            <li><a href="美食推荐.html">美食推荐</a></li>
+            <li><a href="住宿指南.html">住宿指南</a></li>
+            <li><a href="旅游路线.html">旅游线路</a></li>
+            <li><a href="留言互动.html">留言互动</a></li>
+        </ul>
+    </nav>
+
+    <div class="tu1" align="center">
+        <img src="./img/1.jpg" alt="">
+    </div>
+
+    <div>
+        <h1 align="center"><apan class="remen">旅游线路</apan></h1>
+    </div>
+
+    <div class="beijin">
+        <div class="lylx">
+            <img src="./img/微信图片11.jpg" class="img1">
+            <h4 align="center">旅游建议</h4>
+            <h4 align="center"> 1、郴州的各个景点之间隔得都比较远，不太适合自驾游，一天开车都比较累了，特别是新手司机，景区很多都需要开盘山公路<br>
+                2、每天的行程不要排的太满，不然玩的不太尽兴第二天又太累<br>
+                3、郴州昼夜温差山顶山脚温差较大，备好外套长裤，爬坡爬山较多备好运动鞋!<br>
+                4、一定要记得注意防晒!像高椅岭，仰天湖这些景点基本暴露在没有建筑遮挡物的地方，紫外线比较强<br>
+                5、仰天湖大草原很看天气和光线，雾蒙蒙的时候真的没啥看头，在大风车附近看日落也别有风味!<br>
+                6、不要信东江西岸二十块租单车游湖，看不到什么风景<br>
+                7、去莽山记得提前预约买好票，一般都是包括缆车的，不要到现场再买，很可能白跑一趟<br>
+                8、莽山进去景区的时候看好导览图，不然下山后再上需要重新买票<br>
+                9、莽山景区里会有猴子，小心些，吃的不要一直拿在手上，尤其是小朋友要注意安全<br>
+                10、莽山植被茂密，山峰耸立，天黑的会比市区早些，建议在下午5点之前出来<br>
+                11、去郴州旅游，不要相信那些低价团购套餐都是坑，住的酒店也不行<br>
+                12、莽山五指峰山顶和山脚的温差较大，记得提前备好外套，做好防寒的工作<br>
+                13、郴州市区出租车会打表，但是机场、火车站…..附近基本不打表。可以选择网约车最好<br>
+            </h4>
+            <br><br><br>
+
+            <img src="./img/12.jpg" class="img2">
+            <h4 align="center">
+                <P class="p11">出行准备</P>
+                <span>
+                证件类:身份证、学生证、驾驶证<br>
+                电器类:充电宝、充电线、耳机、自拍杆、相机<br>
+                生活类:防晒霜、卸妆水、化妆品、洗漱用品<br>
+                服装类:防晒衣、平底鞋<br>
+                药物类:风油精、驱蚊水、肠胃药、感冒药、创可贴<br>
+                Tips:出门前关好门窗，水电、倒垃圾<br>
+                </span>
+            </h4>
+        </div>
+    </div>
+     <footer>
+        <hr>
+            <p align="center">版权所有:郴州市旅游局办公室 &nbsp;|&nbsp; 联系电话: 12346-888 &nbsp;|&nbsp; 地址:湖南省郴州市燕泉街道38号</p>
+    </footer>
+</body>
+</html>

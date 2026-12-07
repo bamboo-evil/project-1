@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>郴州市旅游网站</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="景区概况.html">景区概况</a></li>
+            <li><a href="热门景点.html">热门景点</a></li>
+            <li><a href="美食推荐.html">美食推荐</a></li>
+            <li><a href="住宿指南.html">住宿指南</a></li>
+            <li><a href="旅游路线.html">旅游线路</a></li>
+            <li><a href="留言互动.html">留言互动</a></li>
+        </ul>
+    </nav>
+
+    <div class="tu1" align="center">
+        <img src="./img/1.jpg" alt="">
+    </div>
+
+    <div>
+        <h1 align="center"><apan class="remen">住宿指南</apan></h1>
+    </div>
+        
+    <div class="beijin">
+        <p class="lj">
+            东江湖<br>
+            这里的住宿选择多到不行可以按照自己的预算来挑提前看好喜欢的 建议选择小东江附近的住宿这样离每个景区都比较近<br>
+        <br>
+            高椅岭与草原地点<br>
+            由于高椅岭和附近草原地理位置较为偏远建议游客也选择在小东江周围住宿以便于出行莽山五指峰
+            莽山五指峰东门区域是新开发的景区周边的餐饮和住宿设施，相对不那么便利多数游客会选择住在养山国家森林公园附近的酒店 以获得更好的服务和便捷<br>
+        <br>
+            裕后街<br>
+            在市区里 旁边是和平夜市很多吃的在附近比较方便也靠近郴州火车站
+        </p>
+    </div>
+     <footer>
+        <hr>
+            <p align="center">版权所有:郴州市旅游局办公室 &nbsp;|&nbsp; 联系电话: 12346-888 &nbsp;|&nbsp; 地址:湖南省郴州市燕泉街道38号</p>
+    </footer>
+</body>
+</html>
